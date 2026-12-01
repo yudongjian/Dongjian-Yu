@@ -1,0 +1,11 @@
+这是独立学术主页，不是 GitHub README 展示页。
+
+最简单的方法：
+1. 解压 Dongjian-Yu-Homepage-上传版.zip。
+2. 将解压后里面的 index.html、assets 文件夹、favicon.svg、.nojekyll 和 LICENSE 上传到 yudongjian/Dongjian-Yu 仓库根目录，覆盖旧首页。
+3. 在仓库 Settings → Pages 选择 Deploy from a branch，分支 main，目录 /(root)，保存。
+4. 部署完成后打开 https://yudongjian.github.io/Dongjian-Yu/ 。对外分享这个地址，页面不会包含 GitHub 的文件列表与 Code 按钮。
+
+不要只把 ZIP 文件直接上传，不要在外面再套一层文件夹。
+源码包用于以后修改内容；不需要放进网站根目录。
+头像暂用 DY 字母卡面；AAAI 年份和专属 Scholar 链接可后续补充。
