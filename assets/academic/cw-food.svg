@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="260" viewBox="0 0 440 260" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">CW-Food — ACM TOMM 2025</title>
+  <desc id="desc">An original concept cover illustrating food image generation from food names, not generated samples or an experimental figure from the paper.</desc>
+  <rect x="1" y="1" width="438" height="258" rx="17" fill="#FCFBFF" stroke="#E1DCEC" stroke-width="2"/>
+  <text x="25" y="43" fill="#5E5588" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">CW-Food</text>
+  <text x="25" y="70" fill="#9386AC" font-family="Segoe UI,Arial,sans-serif" font-size="16">ACM TOMM 2025</text>
+  <rect x="27" y="110" width="128" height="74" rx="13" fill="#EEE8F7" stroke="#D6CAE5"/>
+  <path d="M45 132H136M45 146H119M45 160H129" stroke="#B3A4CA" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168 147H208" stroke="#C5BBD9" stroke-width="2" stroke-linecap="round"/>
+  <g>
+    <rect x="224" y="92" width="78" height="54" rx="10" fill="#F1EDF8" stroke="#DDD4E9"/>
+    <rect x="315" y="92" width="78" height="54" rx="10" fill="#F1EDF8" stroke="#DDD4E9"/>
+    <rect x="224" y="157" width="78" height="54" rx="10" fill="#F1EDF8" stroke="#DDD4E9"/>
+    <rect x="315" y="157" width="78" height="54" rx="10" fill="#F1EDF8" stroke="#DDD4E9"/>
+    <ellipse cx="263" cy="122" rx="25" ry="15" fill="#FFF" stroke="#D7CEE7"/>
+    <ellipse cx="263" cy="121" rx="15" ry="8" fill="#B9ABCD"/>
+    <path d="M340 128C340 116 344 107 354 107C364 107 368 116 368 128Z" fill="#D1BB9F"/>
+    <path d="M337 128H371" stroke="#B5A4C9" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="263" cy="186" rx="25" ry="15" fill="#FFF" stroke="#D7CEE7"/>
+    <circle cx="256" cy="184" r="8" fill="#B1A4C7"/><circle cx="270" cy="185" r="7" fill="#D5B1BA"/>
+    <path d="M337 183H371L365 198H343Z" fill="#B9ABCD"/>
+    <path d="M345 178C341 172 347 171 344 166M356 178C352 172 358 171 355 166M367 178C363 172 369 171 366 166" stroke="#BBACCD" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path d="M25 225H415" stroke="#E8E3F1"/>
+  <text x="25" y="247" fill="#7E7396" font-family="Segoe UI,Arial,sans-serif" font-size="16">Food names to diverse food images</text>
+</svg>

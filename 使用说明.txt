@@ -1,0 +1,9 @@
+使用方法
+
+1. 将 README.md 和 assets 文件夹一起上传到 yudongjian/yudongjian 仓库根目录。
+2. assets/academic/profile.svg 是 DY 字母卡面；可用自己的照片替换，并同步修改 README.md 中的头像路径。
+3. Google Scholar 当前使用姓名搜索链接，可替换为你的个人 Scholar 主页。
+4. 两篇 AAAI 暂未填写会议年份，确认后可补到论文条目及对应徽章中。
+5. OmniFood8K、Food3D 缩略图来自你提供的公开项目页；其他四张为标题概念封面，可替换为论文框架图。
+6. README-preview.html 是离线排版预览，不需要上传到 GitHub。
+7. 本版本采用 GitHub 原生双栏表格，窄屏可横向滚动；实际外观以 GitHub 渲染为准。

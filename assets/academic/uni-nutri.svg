@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="260" viewBox="0 0 440 260" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Uni-Nutri — AAAI</title>
+  <desc id="desc">An original concept cover for RGB-anchored multimodal nutrition estimation, not a figure reproduced from the paper.</desc>
+  <rect x="1" y="1" width="438" height="258" rx="17" fill="#FCFBFF" stroke="#E1DCEC" stroke-width="2"/>
+  <text x="25" y="45" fill="#5E5588" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">Uni-Nutri</text>
+  <rect x="349" y="22" width="66" height="29" rx="14.5" fill="#EDE8F7"/>
+  <text x="382" y="42" text-anchor="middle" fill="#796A9D" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">AAAI</text>
+  <g stroke="#C5BBD9" stroke-width="2" stroke-linecap="round">
+    <path d="M110 110H164L190 137M110 169H164L190 142M244 139H284"/>
+  </g>
+  <rect x="35" y="83" width="87" height="53" rx="10" fill="#F0EAF9" stroke="#D8CDE8"/>
+  <text x="78.5" y="117" text-anchor="middle" fill="#7B689C" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">RGB</text>
+  <rect x="35" y="147" width="87" height="47" rx="10" fill="#F2F3F9" stroke="#D8DDEA"/>
+  <text x="78.5" y="178" text-anchor="middle" fill="#7B829F" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">+ X</text>
+  <circle cx="217" cy="139" r="35" fill="#8E80B4"/>
+  <path d="M205 139H229M217 127V151" stroke="#FCFBFF" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="340" cy="139" r="49" fill="#FFFFFF" stroke="#CDC3E1" stroke-width="2"/>
+  <circle cx="340" cy="139" r="37" fill="#F0ECF8" stroke="#E4DDEE"/>
+  <ellipse cx="330" cy="132" rx="17" ry="8" transform="rotate(-30 330 132)" fill="#A79ABD"/>
+  <ellipse cx="351" cy="149" rx="15" ry="7" transform="rotate(-30 351 149)" fill="#BFB3D0"/>
+  <circle cx="355" cy="123" r="8" fill="#D7B1BC"/>
+  <circle cx="326" cy="153" r="7" fill="#D8C399"/>
+  <path d="M25 211H415" stroke="#E8E3F1"/>
+  <text x="25" y="237" fill="#7E7396" font-family="Segoe UI,Arial,sans-serif" font-size="16">RGB-anchored nutrition estimation</text>
+</svg>
