@@ -107,6 +107,12 @@
     .news-list li { display: grid; grid-template-columns: 63px minmax(0,1fr); gap: 12px; padding: 6px 0; border-bottom: 1px dashed #d8d6e0; font-size: 14px; line-height: 1.65; }
     .news-list li:last-child { border: 0; }
     .news-date { color: var(--accent-soft); font-size: 13px; font-weight: 600; }
+    .coauthored-list { list-style: none; margin: 0; padding: 0; }
+    .coauthored-list li { padding: 15px 0 12px; border-top: 1px dashed #cbc8d5; }
+    .coauthored-list li:last-child { border-bottom: 1px dashed #cbc8d5; }
+    .coauthored-list h3 { margin: 6px 0; font-size: 16px; line-height: 1.45; }
+    .coauthored-list h3 a { color: inherit; }
+    .coauthored-list h3 a:hover, .coauthored-list h3 a:focus-visible { color: var(--accent); text-decoration: underline; }
     .section-note { margin: -3px 0 10px; color: var(--muted); font-size: 12px; }
     .paper { display: grid; grid-template-columns: 190px minmax(0,1fr); gap: 23px; align-items: center; padding: 17px 0; border-top: 1px dashed #cbc8d5; }
     .paper:last-of-type { border-bottom: 1px dashed #cbc8d5; }
@@ -237,6 +243,7 @@
         <a href="#about"><svg class="icon " aria-hidden="true"><use href="#i-user"></use></svg>About</a>
         <a href="#news"><svg class="icon " aria-hidden="true"><use href="#i-news"></use></svg>News</a>
         <a href="#publications"><svg class="icon " aria-hidden="true"><use href="#i-book"></use></svg>Publications</a>
+        <a href="#coauthored"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>合作论文</a>
         <a href="#research"><svg class="icon " aria-hidden="true"><use href="#i-lab"></use></svg>Research</a>
         <a href="#education"><svg class="icon " aria-hidden="true"><use href="#i-cap"></use></svg>Education</a>
         <a href="#projects"><svg class="icon " aria-hidden="true"><use href="#i-folder"></use></svg>Projects</a>
@@ -435,6 +442,33 @@
         </article>
       </section>
       <!-- ==================== 论文列表结束 ==================== -->
+
+      <!-- 合作论文：按出版年份排列，标题链接至论文。 -->
+      <section id="coauthored" aria-labelledby="coauthored-title">
+        <h2 id="coauthored-title">合作论文 <span lang="en">· Co-authored Publications</span></h2>
+        <ul class="coauthored-list">
+          <li>
+            <span class="venue">Information Fusion · 2026</span>
+            <h3><a href="https://doi.org/10.1016/j.inffus.2025.103894">GSU-Fusion: A Text-guided Symmetric U-Net Framework for Infrared and Visible Image Fusion</a></h3>
+            <p class="paper-authors">Qian Jiang, Tao Zhou, <strong>Dongjian Yu</strong>, Yupeng Song, Shaowen Yao, Punming Wang, Xin Jin</p>
+          </li>
+          <li>
+            <span class="venue">Neurocomputing · 2026</span>
+            <h3><a href="https://doi.org/10.1016/j.neucom.2025.131865">YCSC-UNet: A Y-shaped composite spatial channel network based on U-Net for breast lesion ultrasound image segmentation</a></h3>
+            <p class="paper-authors">Wenjun Ma, Qian Jiang, Qianqian Wang, <strong>Dongjian Yu</strong>, Yilong Huang, Bo He, Xin Jin</p>
+          </li>
+          <li>
+            <span class="venue">Information Fusion · 2025</span>
+            <h3><a href="https://doi.org/10.1016/j.inffus.2025.103355">Combining depth and frequency features with Mamba for multi-focus image fusion</a></h3>
+            <p class="paper-authors">Xin Jin, Pengcheng Zhu, <strong>Dongjian Yu</strong>, Michal Wozniak, Qian Jiang, Puming Wang, Wei Zhou</p>
+          </li>
+          <li>
+            <span class="venue">Physica Scripta · 2025</span>
+            <h3><a href="https://doi.org/10.1088/1402-4896/adda96">Pan-sharpening via mixed-input transformer and invertible neural network</a></h3>
+            <p class="paper-authors">Xin Jin, Huanyu Guo, Qian Yu, Shengfa Miao, Qianqian Wang, <strong>Dongjian Yu</strong>, Qian Jiang</p>
+          </li>
+        </ul>
+      </section>
 
       <!-- 研究方向 -->
       <section id="research" aria-labelledby="research-title">
